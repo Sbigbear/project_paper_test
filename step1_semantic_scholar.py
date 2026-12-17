@@ -18,7 +18,7 @@ import os
 import requests
 import time
 import urllib.parse
-import xml.etree.ElementTree as ET
+import defusedxml.ElementTree as ET
 from dotenv import load_dotenv
 
 # โหลดค่าจากไฟล์ .env (ถ้ามีไฟล์นี้อยู่) เข้ามาเป็น environment variable
